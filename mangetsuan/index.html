@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>和モダンダイニング 満月庵 | 仙台駅徒歩5分・掘りごたつ大広間</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f5f2eb;
+      --surface: #ffffff;
+      --indigo: #1f2e42;
+      --gold: #b89446;
+      --vermilion: #a83c32;
+      --text: #262422;
+      --muted: #69645e;
+      --border: #dfd9ce;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .back-bar {
+      background: #141e2b;
+      color: #fff;
+      font-size: 0.85rem;
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .back-bar a { color: #e8d29d; text-decoration: underline; }
+    header {
+      background: var(--indigo);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 16px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--gold);
+    }
+    .logo {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.15em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .moon-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: inline-block;
+    }
+    nav { display: flex; gap: 24px; font-size: 0.92rem; }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      position: relative;
+      height: 72vh;
+      min-height: 430px;
+      max-height: 620px;
+      background: linear-gradient(rgba(18, 28, 42, 0.55), rgba(18, 28, 42, 0.7)),
+                  url('../images/mangetsuan_interior.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+    }
+    .hero-content { max-width: 720px; }
+    .hero-sub {
+      color: #ebd397;
+      font-family: 'Noto Serif JP', serif;
+      letter-spacing: 0.2em;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1.8rem, 3.8vw, 2.8rem);
+      letter-spacing: 0.08em;
+      line-height: 1.4;
+      margin-bottom: 16px;
+    }
+    .hero p { font-size: 1rem; opacity: 0.92; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 64px 20px; }
+    .section-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.8rem;
+      text-align: center;
+      color: var(--indigo);
+      letter-spacing: 0.1em;
+      margin-bottom: 10px;
+    }
+    .section-line {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0 auto 38px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 26px 22px;
+      position: relative;
+    }
+    .feature-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--indigo);
+    }
+    .feature-card h3 {
+      font-family: 'Noto Serif JP', serif;
+      color: var(--indigo);
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+    .feature-card p { font-size: 0.9rem; color: var(--muted); }
+    .plan-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      box-shadow: 0 10px 26px rgba(31, 46, 66, 0.07);
+    }
+    .plan-img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; }
+    .plan-body { padding: 34px; }
+    .plan-tag {
+      display: inline-block;
+      border: 1px solid var(--vermilion);
+      color: var(--vermilion);
+      font-size: 0.82rem;
+      padding: 3px 12px;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .plan-body h3 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.4rem;
+      color: var(--indigo);
+      margin-bottom: 10px;
+    }
+    .price {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--vermilion);
+      margin-bottom: 16px;
+    }
+    .price small { font-family: 'Noto Sans JP', sans-serif; font-size: 0.9rem; color: var(--muted); font-weight: 400; }
+    .menu-list { list-style: none; font-size: 0.92rem; }
+    .menu-list li { padding: 6px 0; border-bottom: 1px dotted var(--border); }
+    .menu-list li::before { content: "・"; color: var(--gold); font-weight: 700; }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .info-table th, .info-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      font-size: 0.95rem;
+    }
+    .info-table th {
+      width: 28%;
+      background: #ece8df;
+      color: var(--indigo);
+      font-family: 'Noto Serif JP', serif;
+    }
+    footer {
+      background: var(--indigo);
+      color: #d5dce3;
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.85rem;
+    }
+    @media (max-width: 768px) {
+      .plan-box { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="back-bar">
+    <span>※ 授業課題用の架空店舗サイトです</span>
+    <a href="../index.html">← 候補店舗一覧に戻る</a>
+  </div>
+
+  <header>
+    <div class="logo"><span class="moon-dot"></span>和モダンダイニング 満月庵</div>
+    <nav>
+      <a href="#features">おもてなし</a>
+      <a href="#plan">冬の宴会コース</a>
+      <a href="#access">店舗案内</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-sub">一年の締めくくりに、心落ち着く贅沢を</div>
+      <h1>掘りごたつでゆったり寛ぐ、<br>大人の和モダン忘年会。</h1>
+      <p>仙台駅西口より徒歩5分。最大50名様収容の広々とした掘りごたつ個室。<br>四季折々の和食と厳選日本茶・ソフトドリンクで、世代を問わず愛されるひとときを。</p>
+    </div>
+  </section>
+
+  <section id="features" class="container">
+    <h2 class="section-title">満月庵のおもてなし</h2>
+    <div class="section-line"></div>
+    <div class="features">
+      <div class="feature-card">
+        <h3>最大50名様の掘りごたつ</h3>
+        <p>足を伸ばしてゆったり座れる掘りごたつ大広間。大人数の忘年会でも快適です。</p>
+      </div>
+      <div class="feature-card">
+        <h3>仙台駅西口 徒歩5分</h3>
+        <p>大通り沿いで分かりやすい立地。幅広い世代の社員様に好評です。</p>
+      </div>
+      <div class="feature-card">
+        <h3>映像・マイク貸出対応</h3>
+        <p>和室ながらプロジェクター＆マイクの貸出に対応。ビンゴ大会もスムーズに進行できます。</p>
+      </div>
+      <div class="feature-card">
+        <h3>厳選日本茶＆ソフトドリンク</h3>
+        <p>香り豊かな焙じ茶・抹茶ラテ・柚子ソーダなど、和食に合うノンアルドリンクが充実。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan" class="container" style="padding-top: 10px;">
+    <h2 class="section-title">冬の特選宴会コース</h2>
+    <div class="section-line"></div>
+    <div class="plan-box">
+      <img src="../images/mangetsuan_food.jpg" alt="満月庵の冬の和食コース" class="plan-img">
+      <div class="plan-body">
+        <span class="plan-tag">2時間ソフトドリンク＆厳選日本茶飲み放題付</span>
+        <h3>満月庵 冬の旬彩会席コース（全7品）</h3>
+        <div class="price">4,000円 <small>（税込 / お一人様）</small></div>
+        <ul class="menu-list">
+          <li>季節の先付け三種盛り合わせ</li>
+          <li>三陸直送 旬のお造り四種盛り</li>
+          <li>仙台せりと銘柄鶏の特製あったか鍋</li>
+          <li>季節野菜と海老の揚げたて天ぷら</li>
+          <li>銀鱈の西京焼き</li>
+          <li>〆の特製うどん</li>
+          <li>宇治抹茶のなめらかプリン</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="access" class="container" style="padding-top: 10px;">
+    <h2 class="section-title">店舗案内・アクセス</h2>
+    <div class="section-line"></div>
+    <table class="info-table">
+      <tr><th>店舗名</th><td>和モダンダイニング 満月庵</td></tr>
+      <tr><th>住所</th><td>〒980-0014 宮城県仙台市青葉区本町1-99-8 満月スクエア B1F（※架空の住所）</td></tr>
+      <tr><th>アクセス</th><td>JR仙台駅 西口より徒歩5分</td></tr>
+      <tr><th>電話番号</th><td>022-000-3333（※架空の電話番号）</td></tr>
+      <tr><th>営業時間</th><td>17:00〜22:30（日曜定休）</td></tr>
+      <tr><th>収容人数</th><td>最大50名様（掘りごたつ大広間あり）</td></tr>
+      <tr><th>設備・サービス</th><td>プロジェクター / スクリーン / ワイヤレスマイク（貸出対応） / 無料Wi-Fi</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 和モダンダイニング 満月庵（授業課題用 架空店舗サイト）</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>忘年会 会場候補リスト（仙台駅周辺） | 情報科 ポスター制作課題</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: #f3f5f8;
+      color: #222;
+      line-height: 1.7;
+      padding: 40px 20px 60px;
+    }
+    .container { max-width: 1080px; margin: 0 auto; }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+    .header h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px; }
+    .header p { color: #555; font-size: 0.95rem; }
+    .condition-box {
+      background: #fff;
+      border-left: 5px solid #2563eb;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .condition-box h2 { font-size: 1.05rem; margin-bottom: 8px; color: #1e3a8a; }
+    .condition-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      list-style: none;
+      font-size: 0.92rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 22px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+    .tag-komorebi { background: #fff1e6; color: #b55d24; }
+    .tag-belsole { background: #eaf1ec; color: #2f4538; }
+    .tag-mangetsuan { background: #e8edf5; color: #1f2e42; }
+    .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .card p { font-size: 0.9rem; color: #555; margin-bottom: 16px; }
+    .meta {
+      list-style: none;
+      font-size: 0.88rem;
+      background: #f8fafc;
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .meta li { margin-bottom: 4px; }
+    .btn {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+    }
+    .btn-komorebi { background: #d97736; }
+    .btn-belsole { background: #2f4538; }
+    .btn-mangetsuan { background: #1f2e42; }
+    .btn:hover { opacity: 0.9; }
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 0.82rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="badge">情報科 ポスター制作課題</div>
+      <h1>忘年会 会場候補リスト（仙台駅周辺）</h1>
+      <p>以下の3店舗はすべて忘年会の基本条件を満たしています。<br>各店舗のサイトを見て、自分のセンスやイメージに合うお店を1つ選び、ポスターを作成しましょう！</p>
+    </div>
+
+    <div class="condition-box">
+      <h2>📌 忘年会の基本条件</h2>
+      <ul class="condition-list">
+        <li><strong>日時：</strong>12月18日（金）18:00〜20:00（17:45集合）</li>
+        <li><strong>人数：</strong>30名</li>
+        <li><strong>予算：</strong>1人 4,500円以内（ソフトドリンク飲み放題込）</li>
+        <li><strong>場所：</strong>仙台駅から徒歩5分以内</li>
+        <li><strong>企画：</strong>ビンゴ大会あり（映像・マイク設備必須）</li>
+      </ul>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="images/komorebi_interior.jpg" alt="創作ダイニング こもれび">
+        <div class="card-body">
+          <span class="tag tag-komorebi">ナチュラル・アットホーム</span>
+          <h3>創作ダイニング こもれび</h3>
+          <p>木のぬくもりあふれる明るい空間。みんなでワイワイ楽しみたい忘年会にぴったり！</p>
+          <ul class="meta">
+            <li>💰 3,800円（ソフトドリンク飲放付）</li>
+            <li>🚉 仙台駅 西口 徒歩3分</li>
+            <li>👥 最大40名 ／ 📽️ プロジェクター・マイク無料</li>
+          </ul>
+          <a href="komorebi/index.html" class="btn btn-komorebi">お店サイトを見る →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/belsole_interior.jpg" alt="本格イタリアン ベル・ソーレ">
+        <div class="card-body">
+          <span class="tag tag-belsole">おしゃれ・華やか</span>
+          <h3>本格イタリアン ベル・ソーレ</h3>
+          <p>レンガ調のスタイリッシュな空間と石窯ピッツァ。ちょっと特別で映える忘年会に！</p>
+          <ul class="meta">
+            <li>💰 4,200円（イタリアンソーダ等飲放付）</li>
+            <li>🚉 仙台駅 東口 徒歩2分</li>
+            <li>👥 最大35名 ／ 📺 大型モニター・マイク完備</li>
+          </ul>
+          <a href="belsole/index.html" class="btn btn-belsole">お店サイトを見る →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/mangetsuan_interior.jpg" alt="和モダンダイニング 満月庵">
+        <div class="card-body">
+          <span class="tag tag-mangetsuan">落ち着き・和モダン</span>
+          <h3>和モダンダイニング 満月庵</h3>
+          <p>掘りごたつの広々空間と冬の旬彩会席。幅広い世代でゆったり寛げる大人の忘年会に！</p>
+          <ul class="meta">
+            <li>💰 4,000円（厳選日本茶等飲放付）</li>
+            <li>🚉 仙台駅 西口 徒歩5分</li>
+            <li>👥 最大50名 ／ 📽️ プロジェクター・マイク対応</li>
+          </ul>
+          <a href="mangetsuan/index.html" class="btn btn-mangetsuan">お店サイトを見る →</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>※掲載されている3店舗および住所・電話番号は、すべて授業課題用に作成された架空のものです。</p>
+    </footer>
+  </div>
+</body>
+</html>
